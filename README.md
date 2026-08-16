@@ -11,30 +11,7 @@
 ## 👋 About Me
 
 ```java
-public class Ragavan {
-    String name = "Ragavan S";
-    String location = "Coimbatore, Tamil Nadu, India";
-    String degree = "B.Tech Information Technology, SKCET";
-    String priorDegree = "Diploma in Computer Engineering (82.34%, Distinction)";
 
-    String[] stack = {
-        "Java", "Python", "C", "C++",
-        "HTML5", "CSS3", "JavaScript",
-        "MySQL", "JDBC", "Git"
-    };
-
-    String[] currentlyLearning = {
-        "Advanced DBMS", "Data Structures & Algorithms",
-        "Full Stack Web Development"
-    };
-
-    String funFact = "I turned a Diploma into a lateral entry B.Tech seat!";
-
-    public String motto() {
-        return "Write clean code, design solid schemas, ship real systems.";
-    }
-}
-```
 
 <br clear="right"/>
 
